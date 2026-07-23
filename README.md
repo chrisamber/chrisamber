@@ -1,8 +1,8 @@
 # Chris Amber
 
-Vibe coder, technically.
+Vibe coder, technically. 
 
-I follow interesting problems until they turn into software. So far: performance tools for musicians, a wine-learning system, and a crawler that turns the web into clean data.
+On a learning journey to follow interesting problems until they turn into software. So far: performance tools for musicians, a wine-learning system, and a crawler that turns the web into clean data.
 
 ## Things I've made
 
