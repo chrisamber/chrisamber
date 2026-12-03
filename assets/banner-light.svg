@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" role="img" aria-label="Chris Amber, musician, guitarist, and builder">
+  <rect width="1280" height="320" fill="#f4efe6"/>
+  <rect x="80" y="96" width="44" height="3" fill="#c47b2b"/>
+  <text x="80" y="168" fill="#1c1916" font-family="Georgia, Times New Roman, serif" font-size="68">Chris Amber</text>
+  <text x="82" y="214" fill="#6d655c" font-family="Georgia, Times New Roman, serif" font-size="22">Musician, guitarist, and builder</text>
+  <g stroke="#e3dbd0" stroke-width="1.25" fill="none">
+    <line x1="760" y1="118" x2="1180" y2="118"/>
+    <line x1="760" y1="136" x2="1180" y2="136"/>
+    <line x1="760" y1="154" x2="1180" y2="154"/>
+    <line x1="760" y1="172" x2="1180" y2="172"/>
+    <line x1="760" y1="190" x2="1180" y2="190"/>
+  </g>
+  <g fill="#c47b2b" stroke="#c47b2b" stroke-linecap="round">
+    <ellipse cx="940" cy="154" rx="12" ry="8.5" transform="rotate(-20 940 154)"/>
+    <line x1="951" y1="150" x2="951" y2="92" stroke-width="2.4"/>
+    <path d="M951 94 C978 104 978 126 956 132" fill="none" stroke-width="2.4"/>
+  </g>
+</svg>
